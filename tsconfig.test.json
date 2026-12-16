@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.api.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": "./node_modules/.tmp/test-dist",
+    "rootDir": "."
+  },
+  "include": ["api/**/*.ts", "tests/**/*.ts"]
+}
